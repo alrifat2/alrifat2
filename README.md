@@ -1,15 +1,14 @@
 ### Hi there 👋
 
 
-🧳 Are you hiring? email me! — al.rifat@outlook.com — New Grad/Early Career FT 🇺🇸 roles only
+🧳 Are you hiring? email me! — al.rifat@outlook.com
 
 ---
 
 summary: 
 
-computing & applied mathematics; may 2026 graduate <br/>
-3 summer internships @ Fortune 3 <br/>
-co-founder of https://photelic.com/ & https://localproxy.app/ <br/>
+swe @ capital one <br/>
+prev co-founder of Localproxy <br/>
 experiences in TypeScript & Python mostly, but happy to explore other tech stack
 
 (.. more ..)
